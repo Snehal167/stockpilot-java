@@ -404,9 +404,6 @@ These alarms work with the Auto Scaling policy to maintain the configured scalin
 <img width="1366" height="396" alt="Screenshot 2026-12-04 205920" src="https://github.com/user-attachments/assets/d151696c-80d3-43dd-bfb7-a8b447bac16e" />
 
 
-### Alarm Monitoring
-
-<img width="1054" height="571" alt="Screenshot 2026-12-04 212026" src="https://github.com/user-attachments/assets/9c568591-3460-4752-8f3f-823bc11d6dee" />
 
 
 ## 📩 8. Amazon SNS Notifications
